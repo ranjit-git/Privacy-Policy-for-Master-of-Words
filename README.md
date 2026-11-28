@@ -1,9 +1,9 @@
-# Privacy Policy for Master of Words: Word puzzle
+# Privacy Policy for Master of Words: Brain Puzzle
 
 **Effective Date:** 29/7/26  
-**Last Updated:** 14/11/26  
+**Last Updated:** 28/11/26  
 
-This Privacy Policy applies to the **Master of Words: Word puzzle** mobile application (also distributed as **Word Master**, hereinafter referred to as the "App"), developed by **Ranjit Pahan** ("we", "us", or "our"). 
+This Privacy Policy applies to the **Master of Words: Brain Puzzle** mobile application (also distributed as **Master of Words** and **Word Master**, hereinafter referred to as the "App"), developed by **Ranjit Pahan** ("we", "us", or "our"). 
 
 We are committed to respecting and protecting your privacy. This policy explains what information the App collects, how it is used, how it is secured, and your rights when you play Master of Words.
 
@@ -19,8 +19,8 @@ However, to deliver seamless puzzle gameplay, optional rewarded advertisements, 
 Your progress and game configurations are stored locally on your device:
 * **Game Progress & Economy:** Current chapter, completed levels, level stars, discovered bonus words, gem balance, free hint balance, daily streak counter, and unlocked milestones.
 * **Preferences & Settings:** Music volume, sound effects toggle, UI audio clicks, haptic feedback settings, and selected language.
-* **Entitlement Status:** Purchase confirmation token for the permanent "Remove Ads" entitlement and Starter Bundle.
-* **Security & Storage at Rest:** All sensitive game progress and player state are stored in a local NoSQL database encrypted at rest using **AES-256 encryption (`HiveAesCipher`)**. Cryptographic keys are generated and protected within your operating system's hardware-backed keystore (`Android Keystore` / `iOS Keychain` via `FlutterSecureStorage`).
+* **Entitlement Status & Operational Counters:** Local entitlement status flag (`isAdsRemoved`) for the permanent "Remove Ads" purchase (including via the Starter Bundle), alongside non-sensitive operational flags (such as daily rewarded-ad counters and soft-update prompt dismissal dates) stored in standard platform preferences (`SharedPreferences`).
+* **Security & Storage at Rest:** All sensitive game progress and player state are stored in a local NoSQL database encrypted at rest using **AES-256 encryption (`HiveAesCipher`)** where supported by the device keystore. Cryptographic keys are generated and protected within your operating system's hardware-backed keystore (`Android Keystore` / `iOS Keychain` via `FlutterSecureStorage`).
 * **Transmission:** We do not transmit, sync, or copy your local database save files to external personal servers.
 
 ### B. Local Notifications
@@ -51,7 +51,7 @@ The App integrates trusted third-party SDKs that process technical data under th
   * *Firebase Crashlytics:* Captures real-time crash logs to fix software errors.
   * *Firebase Remote Config:* Dynamically delivers balance adjustments (e.g., rewarded ad gem payouts, level pacing) and verifies minimum supported app versions without requiring constant store updates.
   * [Firebase Privacy and Security](https://firebase.google.com/support/privacy)
-* **Google Play Games Services / Apple Game Center (Optional):** Provides cloud achievements and global leaderboards. If you sign in, authentication and score records are handled directly by Google or Apple; we do not store your passwords, gamer profiles, or social graphs on external servers.
+* **Google Play Games Services / Apple Game Center (Optional):** Provides cloud achievements and global leaderboards. The App may automatically attempt silent sign-in on supported devices where enabled; authentication and score records are handled directly by Google or Apple, and we do not store your passwords, gamer profiles, or social graphs on external servers.
   * [Google Play Games Terms](https://policies.google.com/privacy)
   * [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 * **In-App Review Services:** Invokes native Google Play In-App Review or Apple StoreKit review dialogs directly via operating system APIs without collecting or storing player credentials.
@@ -94,8 +94,8 @@ Depending on your jurisdiction, you have legal rights regarding your personal in
 
 ### A. European Privacy & Consent (GDPR / UK GDPR)
 * **Google UMP Consent:** When launching the App in the European Economic Area (EEA) or the UK, a consent banner powered by the Google User Messaging Platform (UMP) allows you to accept or reject personalized advertising and vendor cookies.
-* **In-App Revocation:** You can view, modify, or revoke your consent choices at any time directly in the game:
-  * Open **Settings** (gear icon) > Tap **"GDPR Privacy Options"**.
+* **In-App Revocation:** Where required by regional law (such as in the EEA or UK), you can view, modify, or revoke your consent choices at any time directly in the game:
+  * Open **Settings** (gear icon) > Tap **"GDPR Privacy Options"** (displayed when applicable in your region).
 
 ### B. United States State Privacy Rights (California CCPA/CPRA, Virginia, Colorado, etc.)
 Under the California Consumer Privacy Act (CCPA) and similar state laws:
@@ -114,7 +114,7 @@ You can reset or opt out of interest-based advertising across all mobile apps vi
 
 ### E. Direct Data Deletion
 Because we do not host personal player accounts on remote servers, you maintain complete, immediate control over your data:
-* **In-App Reset:** You can instantly and permanently erase all saved progress, level stars, bonus words, and gem balances by opening the in-game **Settings** menu, scrolling to the **DANGER ZONE** section, and selecting **"Erase and Reset All Data"**.
+* **In-App Reset:** You can instantly and permanently erase all saved puzzle progress, level stars, bonus words, and gem balances by opening the in-game **Settings** menu, scrolling to the **DANGER ZONE** section, and selecting **"Erase and Reset All Data"**. (Audio, language preferences, and paid `"Remove Ads"` entitlement status are preserved locally so you do not lose purchased ad-free access, and purchases can also be restored at any time via Settings.)
 * **App Uninstallation:** Uninstalling the App permanently removes all local databases, cached assets, and cryptographic keys from your device.
 
 ---
